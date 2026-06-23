@@ -1,0 +1,136 @@
+{
+  "name": "Sarah Johnson",
+  "email": "sarah.johnson@example.com",
+  "phone": "555-987-6543",
+  "current_role": "Senior Data Scientist",
+  "target_role": "Analytics Director",
+  "target_industry": "Technology",
+  "summary": "Experienced data scientist with 8+ years of expertise in machine learning, statistical analysis, and business intelligence. Proven track record of delivering data-driven solutions that impact business strategy and revenue growth.",
+  
+  "experiences": [
+    {
+      "title": "Senior Data Scientist",
+      "company": "TechCorp Industries",
+      "duration_years": 4,
+      "key_achievements": [
+        "Built machine learning models increasing customer retention by 32%, saving $2.5M annually",
+        "Led team of 5 data scientists on cross-functional analytics initiatives",
+        "Designed and implemented real-time recommendation engine serving 10M+ daily users",
+        "Reduced model training time by 70% through infrastructure optimization",
+        "Developed internal analytics platform used by 100+ business stakeholders"
+      ],
+      "technologies_used": [
+        "Python",
+        "TensorFlow",
+        "Apache Spark",
+        "PostgreSQL",
+        "Tableau",
+        "AWS (S3, EC2, SageMaker)",
+        "Kubernetes",
+        "Git"
+      ]
+    },
+    {
+      "title": "Data Scientist",
+      "company": "FinanceInsights Co",
+      "duration_years": 3.5,
+      "key_achievements": [
+        "Created predictive credit scoring model improving approval accuracy to 96%",
+        "Built end-to-end data pipeline processing 100K+ transactions daily",
+        "Mentored 3 junior data scientists on advanced statistical methods",
+        "Developed fraud detection system preventing $1.2M in losses",
+        "Presented insights to C-level executives influencing strategic decisions"
+      ],
+      "technologies_used": [
+        "Python",
+        "R",
+        "SQL",
+        "scikit-learn",
+        "XGBoost",
+        "Power BI",
+        "Google Cloud Platform",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Junior Data Analyst",
+      "company": "RetailData Solutions",
+      "duration_years": 0.5,
+      "key_achievements": [
+        "Created 20+ dashboards tracking KPIs for executive team",
+        "Analyzed customer behavior data identifying high-value segments",
+        "Automated manual reporting processes saving 10 hours/week"
+      ],
+      "technologies_used": [
+        "Excel",
+        "SQL",
+        "Tableau",
+        "Google Analytics"
+      ]
+    }
+  ],
+  
+  "education": [
+    {
+      "degree": "Master's",
+      "field": "Data Science",
+      "institution": "Stanford University",
+      "graduation_year": 2016,
+      "gpa": 3.85
+    },
+    {
+      "degree": "Bachelor's",
+      "field": "Statistics",
+      "institution": "UC Berkeley",
+      "graduation_year": 2014,
+      "gpa": 3.9
+    }
+  ],
+  
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect - Professional",
+      "issuer": "Amazon Web Services",
+      "date_obtained": "2023-09-20"
+    },
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google Cloud",
+      "date_obtained": "2023-03-15"
+    },
+    {
+      "name": "TensorFlow Professional Certificate",
+      "issuer": "DeepLearning.AI",
+      "date_obtained": "2022-12-10"
+    }
+  ],
+  
+  "skills": [
+    "Python",
+    "R",
+    "SQL",
+    "Machine Learning",
+    "Deep Learning",
+    "Statistics",
+    "Data Analysis",
+    "Tableau",
+    "Power BI",
+    "Apache Spark",
+    "TensorFlow",
+    "scikit-learn",
+    "AWS",
+    "Google Cloud Platform",
+    "Docker",
+    "Kubernetes",
+    "PostgreSQL",
+    "MongoDB",
+    "Git",
+    "Agile/Scrum",
+    "Team Leadership",
+    "Project Management",
+    "Data Visualization",
+    "A/B Testing",
+    "Business Intelligence",
+    "Strategic Planning"
+  ]
+}

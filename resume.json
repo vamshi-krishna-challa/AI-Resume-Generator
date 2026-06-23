@@ -1,0 +1,45 @@
+{
+  "name": "Vamshi Krishna",
+  "email": "vamshi@example.com",
+  "phone": "1234567890",
+  "current_role": "Research Assistant",
+  "summary": "PhD student with AI and ML experience",
+
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "LLMs",
+    "FastAPI",
+    "Data Analytics"
+  ],
+
+  "experiences": [
+    {
+      "title": "Research Assistant",
+      "company": "Louisiana Tech University",
+      "duration_years": 3,
+      "key_achievements": [
+        "Developed ML models"
+      ],
+      "technologies_used": [
+        "Python",
+        "Machine Learning"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "PhD",
+      "field": "Computational Analysis and Modeling",
+      "institution": "Louisiana Tech University",
+      "graduation_year": 2026,
+      "gpa": 4.0
+    }
+  ],
+
+  "certifications": [],
+  "target_role": "AI Research Intern",
+  "target_industry": "Technology"
+}
